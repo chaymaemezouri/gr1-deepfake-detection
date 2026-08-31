@@ -1,0 +1,44 @@
+[
+  {
+    "name": "EfficientNet-B0",
+    "total_params": 4010110,
+    "trainable_params": 4010110,
+    "num_layers": 230,
+    "layer_types": {
+      "Conv2d": 81,
+      "Identity": 81,
+      "SiLU": 49,
+      "Sigmoid": 16,
+      "AdaptiveAvgPool2d": 1,
+      "Flatten": 1,
+      "Linear": 1
+    }
+  },
+  {
+    "name": "ResNet18",
+    "total_params": 11177538,
+    "trainable_params": 11177538,
+    "num_layers": 52,
+    "layer_types": {
+      "Conv2d": 20,
+      "BatchNorm2d": 20,
+      "ReLU": 9,
+      "MaxPool2d": 1,
+      "AdaptiveAvgPool2d": 1,
+      "Linear": 1
+    }
+  },
+  {
+    "name": "SVM-ResNet18",
+    "total_params": 11176512,
+    "trainable_params": 11176512,
+    "num_layers": 51,
+    "layer_types": {
+      "Conv2d": 20,
+      "BatchNorm2d": 20,
+      "ReLU": 9,
+      "MaxPool2d": 1,
+      "AdaptiveAvgPool2d": 1
+    }
+  }
+]

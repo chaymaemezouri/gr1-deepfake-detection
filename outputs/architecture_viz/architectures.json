@@ -1,0 +1,1468 @@
+[
+  {
+    "model_name": "EfficientNet-B0",
+    "total_params": 4010110,
+    "trainable_params": 4010110,
+    "trainable_ratio": 1.0,
+    "num_layers": 131,
+    "layers": [
+      {
+        "name": "conv_stem",
+        "type": "Conv2d",
+        "params": 864,
+        "trainable_params": 864,
+        "details": "3→32, k=(3, 3), s=(2, 2)",
+        "output_shape": "C=32"
+      },
+      {
+        "name": "bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.0.0.conv_dw",
+        "type": "Conv2d",
+        "params": 288,
+        "trainable_params": 288,
+        "details": "32→32, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=32"
+      },
+      {
+        "name": "blocks.0.0.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.0.0.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 264,
+        "trainable_params": 264,
+        "details": "32→8, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=8"
+      },
+      {
+        "name": "blocks.0.0.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.0.0.se.conv_expand",
+        "type": "Conv2d",
+        "params": 288,
+        "trainable_params": 288,
+        "details": "8→32, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=32"
+      },
+      {
+        "name": "blocks.0.0.conv_pw",
+        "type": "Conv2d",
+        "params": 512,
+        "trainable_params": 512,
+        "details": "32→16, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=16"
+      },
+      {
+        "name": "blocks.1.0.conv_pw",
+        "type": "Conv2d",
+        "params": 1536,
+        "trainable_params": 1536,
+        "details": "16→96, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=96"
+      },
+      {
+        "name": "blocks.1.0.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.1.0.conv_dw",
+        "type": "Conv2d",
+        "params": 864,
+        "trainable_params": 864,
+        "details": "96→96, k=(3, 3), s=(2, 2)",
+        "output_shape": "C=96"
+      },
+      {
+        "name": "blocks.1.0.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.1.0.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 388,
+        "trainable_params": 388,
+        "details": "96→4, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=4"
+      },
+      {
+        "name": "blocks.1.0.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.1.0.se.conv_expand",
+        "type": "Conv2d",
+        "params": 480,
+        "trainable_params": 480,
+        "details": "4→96, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=96"
+      },
+      {
+        "name": "blocks.1.0.conv_pwl",
+        "type": "Conv2d",
+        "params": 2304,
+        "trainable_params": 2304,
+        "details": "96→24, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=24"
+      },
+      {
+        "name": "blocks.1.1.conv_pw",
+        "type": "Conv2d",
+        "params": 3456,
+        "trainable_params": 3456,
+        "details": "24→144, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=144"
+      },
+      {
+        "name": "blocks.1.1.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.1.1.conv_dw",
+        "type": "Conv2d",
+        "params": 1296,
+        "trainable_params": 1296,
+        "details": "144→144, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=144"
+      },
+      {
+        "name": "blocks.1.1.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.1.1.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 870,
+        "trainable_params": 870,
+        "details": "144→6, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=6"
+      },
+      {
+        "name": "blocks.1.1.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.1.1.se.conv_expand",
+        "type": "Conv2d",
+        "params": 1008,
+        "trainable_params": 1008,
+        "details": "6→144, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=144"
+      },
+      {
+        "name": "blocks.1.1.conv_pwl",
+        "type": "Conv2d",
+        "params": 3456,
+        "trainable_params": 3456,
+        "details": "144→24, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=24"
+      },
+      {
+        "name": "blocks.2.0.conv_pw",
+        "type": "Conv2d",
+        "params": 3456,
+        "trainable_params": 3456,
+        "details": "24→144, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=144"
+      },
+      {
+        "name": "blocks.2.0.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.2.0.conv_dw",
+        "type": "Conv2d",
+        "params": 3600,
+        "trainable_params": 3600,
+        "details": "144→144, k=(5, 5), s=(2, 2)",
+        "output_shape": "C=144"
+      },
+      {
+        "name": "blocks.2.0.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.2.0.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 870,
+        "trainable_params": 870,
+        "details": "144→6, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=6"
+      },
+      {
+        "name": "blocks.2.0.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.2.0.se.conv_expand",
+        "type": "Conv2d",
+        "params": 1008,
+        "trainable_params": 1008,
+        "details": "6→144, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=144"
+      },
+      {
+        "name": "blocks.2.0.conv_pwl",
+        "type": "Conv2d",
+        "params": 5760,
+        "trainable_params": 5760,
+        "details": "144→40, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=40"
+      },
+      {
+        "name": "blocks.2.1.conv_pw",
+        "type": "Conv2d",
+        "params": 9600,
+        "trainable_params": 9600,
+        "details": "40→240, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=240"
+      },
+      {
+        "name": "blocks.2.1.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.2.1.conv_dw",
+        "type": "Conv2d",
+        "params": 6000,
+        "trainable_params": 6000,
+        "details": "240→240, k=(5, 5), s=(1, 1)",
+        "output_shape": "C=240"
+      },
+      {
+        "name": "blocks.2.1.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.2.1.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 2410,
+        "trainable_params": 2410,
+        "details": "240→10, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=10"
+      },
+      {
+        "name": "blocks.2.1.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.2.1.se.conv_expand",
+        "type": "Conv2d",
+        "params": 2640,
+        "trainable_params": 2640,
+        "details": "10→240, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=240"
+      },
+      {
+        "name": "blocks.2.1.conv_pwl",
+        "type": "Conv2d",
+        "params": 9600,
+        "trainable_params": 9600,
+        "details": "240→40, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=40"
+      },
+      {
+        "name": "blocks.3.0.conv_pw",
+        "type": "Conv2d",
+        "params": 9600,
+        "trainable_params": 9600,
+        "details": "40→240, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=240"
+      },
+      {
+        "name": "blocks.3.0.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.0.conv_dw",
+        "type": "Conv2d",
+        "params": 2160,
+        "trainable_params": 2160,
+        "details": "240→240, k=(3, 3), s=(2, 2)",
+        "output_shape": "C=240"
+      },
+      {
+        "name": "blocks.3.0.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.0.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 2410,
+        "trainable_params": 2410,
+        "details": "240→10, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=10"
+      },
+      {
+        "name": "blocks.3.0.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.0.se.conv_expand",
+        "type": "Conv2d",
+        "params": 2640,
+        "trainable_params": 2640,
+        "details": "10→240, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=240"
+      },
+      {
+        "name": "blocks.3.0.conv_pwl",
+        "type": "Conv2d",
+        "params": 19200,
+        "trainable_params": 19200,
+        "details": "240→80, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=80"
+      },
+      {
+        "name": "blocks.3.1.conv_pw",
+        "type": "Conv2d",
+        "params": 38400,
+        "trainable_params": 38400,
+        "details": "80→480, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.3.1.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.1.conv_dw",
+        "type": "Conv2d",
+        "params": 4320,
+        "trainable_params": 4320,
+        "details": "480→480, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.3.1.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.1.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 9620,
+        "trainable_params": 9620,
+        "details": "480→20, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=20"
+      },
+      {
+        "name": "blocks.3.1.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.1.se.conv_expand",
+        "type": "Conv2d",
+        "params": 10080,
+        "trainable_params": 10080,
+        "details": "20→480, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.3.1.conv_pwl",
+        "type": "Conv2d",
+        "params": 38400,
+        "trainable_params": 38400,
+        "details": "480→80, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=80"
+      },
+      {
+        "name": "blocks.3.2.conv_pw",
+        "type": "Conv2d",
+        "params": 38400,
+        "trainable_params": 38400,
+        "details": "80→480, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.3.2.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.2.conv_dw",
+        "type": "Conv2d",
+        "params": 4320,
+        "trainable_params": 4320,
+        "details": "480→480, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.3.2.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.2.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 9620,
+        "trainable_params": 9620,
+        "details": "480→20, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=20"
+      },
+      {
+        "name": "blocks.3.2.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.3.2.se.conv_expand",
+        "type": "Conv2d",
+        "params": 10080,
+        "trainable_params": 10080,
+        "details": "20→480, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.3.2.conv_pwl",
+        "type": "Conv2d",
+        "params": 38400,
+        "trainable_params": 38400,
+        "details": "480→80, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=80"
+      },
+      {
+        "name": "blocks.4.0.conv_pw",
+        "type": "Conv2d",
+        "params": 38400,
+        "trainable_params": 38400,
+        "details": "80→480, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.4.0.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.0.conv_dw",
+        "type": "Conv2d",
+        "params": 12000,
+        "trainable_params": 12000,
+        "details": "480→480, k=(5, 5), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.4.0.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.0.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 9620,
+        "trainable_params": 9620,
+        "details": "480→20, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=20"
+      },
+      {
+        "name": "blocks.4.0.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.0.se.conv_expand",
+        "type": "Conv2d",
+        "params": 10080,
+        "trainable_params": 10080,
+        "details": "20→480, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=480"
+      },
+      {
+        "name": "blocks.4.0.conv_pwl",
+        "type": "Conv2d",
+        "params": 53760,
+        "trainable_params": 53760,
+        "details": "480→112, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=112"
+      },
+      {
+        "name": "blocks.4.1.conv_pw",
+        "type": "Conv2d",
+        "params": 75264,
+        "trainable_params": 75264,
+        "details": "112→672, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.4.1.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.1.conv_dw",
+        "type": "Conv2d",
+        "params": 16800,
+        "trainable_params": 16800,
+        "details": "672→672, k=(5, 5), s=(1, 1)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.4.1.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.1.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 18844,
+        "trainable_params": 18844,
+        "details": "672→28, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=28"
+      },
+      {
+        "name": "blocks.4.1.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.1.se.conv_expand",
+        "type": "Conv2d",
+        "params": 19488,
+        "trainable_params": 19488,
+        "details": "28→672, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.4.1.conv_pwl",
+        "type": "Conv2d",
+        "params": 75264,
+        "trainable_params": 75264,
+        "details": "672→112, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=112"
+      },
+      {
+        "name": "blocks.4.2.conv_pw",
+        "type": "Conv2d",
+        "params": 75264,
+        "trainable_params": 75264,
+        "details": "112→672, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.4.2.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.2.conv_dw",
+        "type": "Conv2d",
+        "params": 16800,
+        "trainable_params": 16800,
+        "details": "672→672, k=(5, 5), s=(1, 1)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.4.2.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.2.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 18844,
+        "trainable_params": 18844,
+        "details": "672→28, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=28"
+      },
+      {
+        "name": "blocks.4.2.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.4.2.se.conv_expand",
+        "type": "Conv2d",
+        "params": 19488,
+        "trainable_params": 19488,
+        "details": "28→672, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.4.2.conv_pwl",
+        "type": "Conv2d",
+        "params": 75264,
+        "trainable_params": 75264,
+        "details": "672→112, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=112"
+      },
+      {
+        "name": "blocks.5.0.conv_pw",
+        "type": "Conv2d",
+        "params": 75264,
+        "trainable_params": 75264,
+        "details": "112→672, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.5.0.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.0.conv_dw",
+        "type": "Conv2d",
+        "params": 16800,
+        "trainable_params": 16800,
+        "details": "672→672, k=(5, 5), s=(2, 2)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.5.0.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.0.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 18844,
+        "trainable_params": 18844,
+        "details": "672→28, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=28"
+      },
+      {
+        "name": "blocks.5.0.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.0.se.conv_expand",
+        "type": "Conv2d",
+        "params": 19488,
+        "trainable_params": 19488,
+        "details": "28→672, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=672"
+      },
+      {
+        "name": "blocks.5.0.conv_pwl",
+        "type": "Conv2d",
+        "params": 129024,
+        "trainable_params": 129024,
+        "details": "672→192, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=192"
+      },
+      {
+        "name": "blocks.5.1.conv_pw",
+        "type": "Conv2d",
+        "params": 221184,
+        "trainable_params": 221184,
+        "details": "192→1152, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.1.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.1.conv_dw",
+        "type": "Conv2d",
+        "params": 28800,
+        "trainable_params": 28800,
+        "details": "1152→1152, k=(5, 5), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.1.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.1.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 55344,
+        "trainable_params": 55344,
+        "details": "1152→48, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=48"
+      },
+      {
+        "name": "blocks.5.1.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.1.se.conv_expand",
+        "type": "Conv2d",
+        "params": 56448,
+        "trainable_params": 56448,
+        "details": "48→1152, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.1.conv_pwl",
+        "type": "Conv2d",
+        "params": 221184,
+        "trainable_params": 221184,
+        "details": "1152→192, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=192"
+      },
+      {
+        "name": "blocks.5.2.conv_pw",
+        "type": "Conv2d",
+        "params": 221184,
+        "trainable_params": 221184,
+        "details": "192→1152, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.2.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.2.conv_dw",
+        "type": "Conv2d",
+        "params": 28800,
+        "trainable_params": 28800,
+        "details": "1152→1152, k=(5, 5), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.2.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.2.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 55344,
+        "trainable_params": 55344,
+        "details": "1152→48, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=48"
+      },
+      {
+        "name": "blocks.5.2.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.2.se.conv_expand",
+        "type": "Conv2d",
+        "params": 56448,
+        "trainable_params": 56448,
+        "details": "48→1152, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.2.conv_pwl",
+        "type": "Conv2d",
+        "params": 221184,
+        "trainable_params": 221184,
+        "details": "1152→192, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=192"
+      },
+      {
+        "name": "blocks.5.3.conv_pw",
+        "type": "Conv2d",
+        "params": 221184,
+        "trainable_params": 221184,
+        "details": "192→1152, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.3.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.3.conv_dw",
+        "type": "Conv2d",
+        "params": 28800,
+        "trainable_params": 28800,
+        "details": "1152→1152, k=(5, 5), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.3.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.3.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 55344,
+        "trainable_params": 55344,
+        "details": "1152→48, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=48"
+      },
+      {
+        "name": "blocks.5.3.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.5.3.se.conv_expand",
+        "type": "Conv2d",
+        "params": 56448,
+        "trainable_params": 56448,
+        "details": "48→1152, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.5.3.conv_pwl",
+        "type": "Conv2d",
+        "params": 221184,
+        "trainable_params": 221184,
+        "details": "1152→192, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=192"
+      },
+      {
+        "name": "blocks.6.0.conv_pw",
+        "type": "Conv2d",
+        "params": 221184,
+        "trainable_params": 221184,
+        "details": "192→1152, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.6.0.bn1.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.6.0.conv_dw",
+        "type": "Conv2d",
+        "params": 10368,
+        "trainable_params": 10368,
+        "details": "1152→1152, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.6.0.bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.6.0.se.conv_reduce",
+        "type": "Conv2d",
+        "params": 55344,
+        "trainable_params": 55344,
+        "details": "1152→48, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=48"
+      },
+      {
+        "name": "blocks.6.0.se.act1",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "blocks.6.0.se.conv_expand",
+        "type": "Conv2d",
+        "params": 56448,
+        "trainable_params": 56448,
+        "details": "48→1152, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1152"
+      },
+      {
+        "name": "blocks.6.0.conv_pwl",
+        "type": "Conv2d",
+        "params": 368640,
+        "trainable_params": 368640,
+        "details": "1152→320, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=320"
+      },
+      {
+        "name": "conv_head",
+        "type": "Conv2d",
+        "params": 409600,
+        "trainable_params": 409600,
+        "details": "320→1280, k=(1, 1), s=(1, 1)",
+        "output_shape": "C=1280"
+      },
+      {
+        "name": "bn2.act",
+        "type": "SiLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "classifier",
+        "type": "Linear",
+        "params": 2562,
+        "trainable_params": 2562,
+        "details": "1280→2",
+        "output_shape": "(2,)"
+      }
+    ]
+  },
+  {
+    "model_name": "ResNet18",
+    "total_params": 11177538,
+    "trainable_params": 11177538,
+    "trainable_ratio": 1.0,
+    "num_layers": 50,
+    "layers": [
+      {
+        "name": "conv1",
+        "type": "Conv2d",
+        "params": 9408,
+        "trainable_params": 9408,
+        "details": "3→64, k=(7, 7), s=(2, 2)",
+        "output_shape": "C=64"
+      },
+      {
+        "name": "bn1",
+        "type": "BatchNorm2d",
+        "params": 128,
+        "trainable_params": 128,
+        "details": "features=64",
+        "output_shape": ""
+      },
+      {
+        "name": "relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer1.0.conv1",
+        "type": "Conv2d",
+        "params": 36864,
+        "trainable_params": 36864,
+        "details": "64→64, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=64"
+      },
+      {
+        "name": "layer1.0.bn1",
+        "type": "BatchNorm2d",
+        "params": 128,
+        "trainable_params": 128,
+        "details": "features=64",
+        "output_shape": ""
+      },
+      {
+        "name": "layer1.0.relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer1.0.conv2",
+        "type": "Conv2d",
+        "params": 36864,
+        "trainable_params": 36864,
+        "details": "64→64, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=64"
+      },
+      {
+        "name": "layer1.0.bn2",
+        "type": "BatchNorm2d",
+        "params": 128,
+        "trainable_params": 128,
+        "details": "features=64",
+        "output_shape": ""
+      },
+      {
+        "name": "layer1.1.conv1",
+        "type": "Conv2d",
+        "params": 36864,
+        "trainable_params": 36864,
+        "details": "64→64, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=64"
+      },
+      {
+        "name": "layer1.1.bn1",
+        "type": "BatchNorm2d",
+        "params": 128,
+        "trainable_params": 128,
+        "details": "features=64",
+        "output_shape": ""
+      },
+      {
+        "name": "layer1.1.relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer1.1.conv2",
+        "type": "Conv2d",
+        "params": 36864,
+        "trainable_params": 36864,
+        "details": "64→64, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=64"
+      },
+      {
+        "name": "layer1.1.bn2",
+        "type": "BatchNorm2d",
+        "params": 128,
+        "trainable_params": 128,
+        "details": "features=64",
+        "output_shape": ""
+      },
+      {
+        "name": "layer2.0.conv1",
+        "type": "Conv2d",
+        "params": 73728,
+        "trainable_params": 73728,
+        "details": "64→128, k=(3, 3), s=(2, 2)",
+        "output_shape": "C=128"
+      },
+      {
+        "name": "layer2.0.bn1",
+        "type": "BatchNorm2d",
+        "params": 256,
+        "trainable_params": 256,
+        "details": "features=128",
+        "output_shape": ""
+      },
+      {
+        "name": "layer2.0.relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer2.0.conv2",
+        "type": "Conv2d",
+        "params": 147456,
+        "trainable_params": 147456,
+        "details": "128→128, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=128"
+      },
+      {
+        "name": "layer2.0.bn2",
+        "type": "BatchNorm2d",
+        "params": 256,
+        "trainable_params": 256,
+        "details": "features=128",
+        "output_shape": ""
+      },
+      {
+        "name": "layer2.0.downsample.0",
+        "type": "Conv2d",
+        "params": 8192,
+        "trainable_params": 8192,
+        "details": "64→128, k=(1, 1), s=(2, 2)",
+        "output_shape": "C=128"
+      },
+      {
+        "name": "layer2.0.downsample.1",
+        "type": "BatchNorm2d",
+        "params": 256,
+        "trainable_params": 256,
+        "details": "features=128",
+        "output_shape": ""
+      },
+      {
+        "name": "layer2.1.conv1",
+        "type": "Conv2d",
+        "params": 147456,
+        "trainable_params": 147456,
+        "details": "128→128, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=128"
+      },
+      {
+        "name": "layer2.1.bn1",
+        "type": "BatchNorm2d",
+        "params": 256,
+        "trainable_params": 256,
+        "details": "features=128",
+        "output_shape": ""
+      },
+      {
+        "name": "layer2.1.relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer2.1.conv2",
+        "type": "Conv2d",
+        "params": 147456,
+        "trainable_params": 147456,
+        "details": "128→128, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=128"
+      },
+      {
+        "name": "layer2.1.bn2",
+        "type": "BatchNorm2d",
+        "params": 256,
+        "trainable_params": 256,
+        "details": "features=128",
+        "output_shape": ""
+      },
+      {
+        "name": "layer3.0.conv1",
+        "type": "Conv2d",
+        "params": 294912,
+        "trainable_params": 294912,
+        "details": "128→256, k=(3, 3), s=(2, 2)",
+        "output_shape": "C=256"
+      },
+      {
+        "name": "layer3.0.bn1",
+        "type": "BatchNorm2d",
+        "params": 512,
+        "trainable_params": 512,
+        "details": "features=256",
+        "output_shape": ""
+      },
+      {
+        "name": "layer3.0.relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer3.0.conv2",
+        "type": "Conv2d",
+        "params": 589824,
+        "trainable_params": 589824,
+        "details": "256→256, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=256"
+      },
+      {
+        "name": "layer3.0.bn2",
+        "type": "BatchNorm2d",
+        "params": 512,
+        "trainable_params": 512,
+        "details": "features=256",
+        "output_shape": ""
+      },
+      {
+        "name": "layer3.0.downsample.0",
+        "type": "Conv2d",
+        "params": 32768,
+        "trainable_params": 32768,
+        "details": "128→256, k=(1, 1), s=(2, 2)",
+        "output_shape": "C=256"
+      },
+      {
+        "name": "layer3.0.downsample.1",
+        "type": "BatchNorm2d",
+        "params": 512,
+        "trainable_params": 512,
+        "details": "features=256",
+        "output_shape": ""
+      },
+      {
+        "name": "layer3.1.conv1",
+        "type": "Conv2d",
+        "params": 589824,
+        "trainable_params": 589824,
+        "details": "256→256, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=256"
+      },
+      {
+        "name": "layer3.1.bn1",
+        "type": "BatchNorm2d",
+        "params": 512,
+        "trainable_params": 512,
+        "details": "features=256",
+        "output_shape": ""
+      },
+      {
+        "name": "layer3.1.relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer3.1.conv2",
+        "type": "Conv2d",
+        "params": 589824,
+        "trainable_params": 589824,
+        "details": "256→256, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=256"
+      },
+      {
+        "name": "layer3.1.bn2",
+        "type": "BatchNorm2d",
+        "params": 512,
+        "trainable_params": 512,
+        "details": "features=256",
+        "output_shape": ""
+      },
+      {
+        "name": "layer4.0.conv1",
+        "type": "Conv2d",
+        "params": 1179648,
+        "trainable_params": 1179648,
+        "details": "256→512, k=(3, 3), s=(2, 2)",
+        "output_shape": "C=512"
+      },
+      {
+        "name": "layer4.0.bn1",
+        "type": "BatchNorm2d",
+        "params": 1024,
+        "trainable_params": 1024,
+        "details": "features=512",
+        "output_shape": ""
+      },
+      {
+        "name": "layer4.0.relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer4.0.conv2",
+        "type": "Conv2d",
+        "params": 2359296,
+        "trainable_params": 2359296,
+        "details": "512→512, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=512"
+      },
+      {
+        "name": "layer4.0.bn2",
+        "type": "BatchNorm2d",
+        "params": 1024,
+        "trainable_params": 1024,
+        "details": "features=512",
+        "output_shape": ""
+      },
+      {
+        "name": "layer4.0.downsample.0",
+        "type": "Conv2d",
+        "params": 131072,
+        "trainable_params": 131072,
+        "details": "256→512, k=(1, 1), s=(2, 2)",
+        "output_shape": "C=512"
+      },
+      {
+        "name": "layer4.0.downsample.1",
+        "type": "BatchNorm2d",
+        "params": 1024,
+        "trainable_params": 1024,
+        "details": "features=512",
+        "output_shape": ""
+      },
+      {
+        "name": "layer4.1.conv1",
+        "type": "Conv2d",
+        "params": 2359296,
+        "trainable_params": 2359296,
+        "details": "512→512, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=512"
+      },
+      {
+        "name": "layer4.1.bn1",
+        "type": "BatchNorm2d",
+        "params": 1024,
+        "trainable_params": 1024,
+        "details": "features=512",
+        "output_shape": ""
+      },
+      {
+        "name": "layer4.1.relu",
+        "type": "ReLU",
+        "params": 0,
+        "trainable_params": 0,
+        "details": "activation",
+        "output_shape": ""
+      },
+      {
+        "name": "layer4.1.conv2",
+        "type": "Conv2d",
+        "params": 2359296,
+        "trainable_params": 2359296,
+        "details": "512→512, k=(3, 3), s=(1, 1)",
+        "output_shape": "C=512"
+      },
+      {
+        "name": "layer4.1.bn2",
+        "type": "BatchNorm2d",
+        "params": 1024,
+        "trainable_params": 1024,
+        "details": "features=512",
+        "output_shape": ""
+      },
+      {
+        "name": "fc",
+        "type": "Linear",
+        "params": 1026,
+        "trainable_params": 1026,
+        "details": "512→2",
+        "output_shape": "(2,)"
+      }
+    ]
+  }
+]

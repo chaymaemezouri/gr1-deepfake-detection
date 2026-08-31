@@ -1,0 +1,51 @@
+Layer,Name,Type,Details,Parameters,Trainable,Output Shape
+1,conv1,Conv2d,"3→64, k=(7, 7), s=(2, 2)",9408,Yes,C=64
+2,bn1,BatchNorm2d,features=64,128,Yes,
+3,relu,ReLU,activation,0,No,
+4,layer1.0.conv1,Conv2d,"64→64, k=(3, 3), s=(1, 1)",36864,Yes,C=64
+5,layer1.0.bn1,BatchNorm2d,features=64,128,Yes,
+6,layer1.0.relu,ReLU,activation,0,No,
+7,layer1.0.conv2,Conv2d,"64→64, k=(3, 3), s=(1, 1)",36864,Yes,C=64
+8,layer1.0.bn2,BatchNorm2d,features=64,128,Yes,
+9,layer1.1.conv1,Conv2d,"64→64, k=(3, 3), s=(1, 1)",36864,Yes,C=64
+10,layer1.1.bn1,BatchNorm2d,features=64,128,Yes,
+11,layer1.1.relu,ReLU,activation,0,No,
+12,layer1.1.conv2,Conv2d,"64→64, k=(3, 3), s=(1, 1)",36864,Yes,C=64
+13,layer1.1.bn2,BatchNorm2d,features=64,128,Yes,
+14,layer2.0.conv1,Conv2d,"64→128, k=(3, 3), s=(2, 2)",73728,Yes,C=128
+15,layer2.0.bn1,BatchNorm2d,features=128,256,Yes,
+16,layer2.0.relu,ReLU,activation,0,No,
+17,layer2.0.conv2,Conv2d,"128→128, k=(3, 3), s=(1, 1)",147456,Yes,C=128
+18,layer2.0.bn2,BatchNorm2d,features=128,256,Yes,
+19,layer2.0.downsample.0,Conv2d,"64→128, k=(1, 1), s=(2, 2)",8192,Yes,C=128
+20,layer2.0.downsample.1,BatchNorm2d,features=128,256,Yes,
+21,layer2.1.conv1,Conv2d,"128→128, k=(3, 3), s=(1, 1)",147456,Yes,C=128
+22,layer2.1.bn1,BatchNorm2d,features=128,256,Yes,
+23,layer2.1.relu,ReLU,activation,0,No,
+24,layer2.1.conv2,Conv2d,"128→128, k=(3, 3), s=(1, 1)",147456,Yes,C=128
+25,layer2.1.bn2,BatchNorm2d,features=128,256,Yes,
+26,layer3.0.conv1,Conv2d,"128→256, k=(3, 3), s=(2, 2)",294912,Yes,C=256
+27,layer3.0.bn1,BatchNorm2d,features=256,512,Yes,
+28,layer3.0.relu,ReLU,activation,0,No,
+29,layer3.0.conv2,Conv2d,"256→256, k=(3, 3), s=(1, 1)",589824,Yes,C=256
+30,layer3.0.bn2,BatchNorm2d,features=256,512,Yes,
+31,layer3.0.downsample.0,Conv2d,"128→256, k=(1, 1), s=(2, 2)",32768,Yes,C=256
+32,layer3.0.downsample.1,BatchNorm2d,features=256,512,Yes,
+33,layer3.1.conv1,Conv2d,"256→256, k=(3, 3), s=(1, 1)",589824,Yes,C=256
+34,layer3.1.bn1,BatchNorm2d,features=256,512,Yes,
+35,layer3.1.relu,ReLU,activation,0,No,
+36,layer3.1.conv2,Conv2d,"256→256, k=(3, 3), s=(1, 1)",589824,Yes,C=256
+37,layer3.1.bn2,BatchNorm2d,features=256,512,Yes,
+38,layer4.0.conv1,Conv2d,"256→512, k=(3, 3), s=(2, 2)",1179648,Yes,C=512
+39,layer4.0.bn1,BatchNorm2d,features=512,1024,Yes,
+40,layer4.0.relu,ReLU,activation,0,No,
+41,layer4.0.conv2,Conv2d,"512→512, k=(3, 3), s=(1, 1)",2359296,Yes,C=512
+42,layer4.0.bn2,BatchNorm2d,features=512,1024,Yes,
+43,layer4.0.downsample.0,Conv2d,"256→512, k=(1, 1), s=(2, 2)",131072,Yes,C=512
+44,layer4.0.downsample.1,BatchNorm2d,features=512,1024,Yes,
+45,layer4.1.conv1,Conv2d,"512→512, k=(3, 3), s=(1, 1)",2359296,Yes,C=512
+46,layer4.1.bn1,BatchNorm2d,features=512,1024,Yes,
+47,layer4.1.relu,ReLU,activation,0,No,
+48,layer4.1.conv2,Conv2d,"512→512, k=(3, 3), s=(1, 1)",2359296,Yes,C=512
+49,layer4.1.bn2,BatchNorm2d,features=512,1024,Yes,
+50,fc,Linear,512→2,1026,Yes,"(2,)"

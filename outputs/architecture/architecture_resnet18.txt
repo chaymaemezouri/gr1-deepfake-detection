@@ -1,0 +1,243 @@
+====================================================================================================
+ARCHITECTURE: ResNet18
+====================================================================================================
+
+Paramètres totaux:      11,177,538
+Paramètres entraînables: 11,177,538
+Paramètres gelés:       0
+Nombre de couches:      52
+
+Types de couches:
+----------------------------------------------------------------------------------------------------
+  Conv2d                                   :   20
+  BatchNorm2d                              :   20
+  ReLU                                     :    9
+  MaxPool2d                                :    1
+  AdaptiveAvgPool2d                        :    1
+  Linear                                   :    1
+
+====================================================================================================
+DÉTAIL DES COUCHES
+====================================================================================================
+
+[1] conv1
+    Type: Conv2d
+    Params: 9,408
+    Channels: 3 → 64 | Kernel: (7, 7)
+
+[2] bn1
+    Type: BatchNorm2d
+    Params: 128
+
+[3] relu
+    Type: ReLU
+    Params: 0
+
+[4] maxpool
+    Type: MaxPool2d
+    Params: 0
+
+[5] layer1.0.conv1
+    Type: Conv2d
+    Params: 36,864
+    Channels: 64 → 64 | Kernel: (3, 3)
+
+[6] layer1.0.bn1
+    Type: BatchNorm2d
+    Params: 128
+
+[7] layer1.0.relu
+    Type: ReLU
+    Params: 0
+
+[8] layer1.0.conv2
+    Type: Conv2d
+    Params: 36,864
+    Channels: 64 → 64 | Kernel: (3, 3)
+
+[9] layer1.0.bn2
+    Type: BatchNorm2d
+    Params: 128
+
+[10] layer1.1.conv1
+    Type: Conv2d
+    Params: 36,864
+    Channels: 64 → 64 | Kernel: (3, 3)
+
+[11] layer1.1.bn1
+    Type: BatchNorm2d
+    Params: 128
+
+[12] layer1.1.relu
+    Type: ReLU
+    Params: 0
+
+[13] layer1.1.conv2
+    Type: Conv2d
+    Params: 36,864
+    Channels: 64 → 64 | Kernel: (3, 3)
+
+[14] layer1.1.bn2
+    Type: BatchNorm2d
+    Params: 128
+
+[15] layer2.0.conv1
+    Type: Conv2d
+    Params: 73,728
+    Channels: 64 → 128 | Kernel: (3, 3)
+
+[16] layer2.0.bn1
+    Type: BatchNorm2d
+    Params: 256
+
+[17] layer2.0.relu
+    Type: ReLU
+    Params: 0
+
+[18] layer2.0.conv2
+    Type: Conv2d
+    Params: 147,456
+    Channels: 128 → 128 | Kernel: (3, 3)
+
+[19] layer2.0.bn2
+    Type: BatchNorm2d
+    Params: 256
+
+[20] layer2.0.downsample.0
+    Type: Conv2d
+    Params: 8,192
+    Channels: 64 → 128 | Kernel: (1, 1)
+
+[21] layer2.0.downsample.1
+    Type: BatchNorm2d
+    Params: 256
+
+[22] layer2.1.conv1
+    Type: Conv2d
+    Params: 147,456
+    Channels: 128 → 128 | Kernel: (3, 3)
+
+[23] layer2.1.bn1
+    Type: BatchNorm2d
+    Params: 256
+
+[24] layer2.1.relu
+    Type: ReLU
+    Params: 0
+
+[25] layer2.1.conv2
+    Type: Conv2d
+    Params: 147,456
+    Channels: 128 → 128 | Kernel: (3, 3)
+
+[26] layer2.1.bn2
+    Type: BatchNorm2d
+    Params: 256
+
+[27] layer3.0.conv1
+    Type: Conv2d
+    Params: 294,912
+    Channels: 128 → 256 | Kernel: (3, 3)
+
+[28] layer3.0.bn1
+    Type: BatchNorm2d
+    Params: 512
+
+[29] layer3.0.relu
+    Type: ReLU
+    Params: 0
+
+[30] layer3.0.conv2
+    Type: Conv2d
+    Params: 589,824
+    Channels: 256 → 256 | Kernel: (3, 3)
+
+[31] layer3.0.bn2
+    Type: BatchNorm2d
+    Params: 512
+
+[32] layer3.0.downsample.0
+    Type: Conv2d
+    Params: 32,768
+    Channels: 128 → 256 | Kernel: (1, 1)
+
+[33] layer3.0.downsample.1
+    Type: BatchNorm2d
+    Params: 512
+
+[34] layer3.1.conv1
+    Type: Conv2d
+    Params: 589,824
+    Channels: 256 → 256 | Kernel: (3, 3)
+
+[35] layer3.1.bn1
+    Type: BatchNorm2d
+    Params: 512
+
+[36] layer3.1.relu
+    Type: ReLU
+    Params: 0
+
+[37] layer3.1.conv2
+    Type: Conv2d
+    Params: 589,824
+    Channels: 256 → 256 | Kernel: (3, 3)
+
+[38] layer3.1.bn2
+    Type: BatchNorm2d
+    Params: 512
+
+[39] layer4.0.conv1
+    Type: Conv2d
+    Params: 1,179,648
+    Channels: 256 → 512 | Kernel: (3, 3)
+
+[40] layer4.0.bn1
+    Type: BatchNorm2d
+    Params: 1,024
+
+[41] layer4.0.relu
+    Type: ReLU
+    Params: 0
+
+[42] layer4.0.conv2
+    Type: Conv2d
+    Params: 2,359,296
+    Channels: 512 → 512 | Kernel: (3, 3)
+
+[43] layer4.0.bn2
+    Type: BatchNorm2d
+    Params: 1,024
+
+[44] layer4.0.downsample.0
+    Type: Conv2d
+    Params: 131,072
+    Channels: 256 → 512 | Kernel: (1, 1)
+
+[45] layer4.0.downsample.1
+    Type: BatchNorm2d
+    Params: 1,024
+
+[46] layer4.1.conv1
+    Type: Conv2d
+    Params: 2,359,296
+    Channels: 512 → 512 | Kernel: (3, 3)
+
+[47] layer4.1.bn1
+    Type: BatchNorm2d
+    Params: 1,024
+
+[48] layer4.1.relu
+    Type: ReLU
+    Params: 0
+
+[49] layer4.1.conv2
+    Type: Conv2d
+    Params: 2,359,296
+    Channels: 512 → 512 | Kernel: (3, 3)
+
+[50] layer4.1.bn2
+    Type: BatchNorm2d
+    Params: 1,024
+
+... et 2 autres couches

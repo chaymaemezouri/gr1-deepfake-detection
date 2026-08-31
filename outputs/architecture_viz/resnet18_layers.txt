@@ -1,0 +1,63 @@
+====================================================================================================
+ARCHITECTURE: ResNet18
+====================================================================================================
+
+Paramètres totaux:            11,177,538
+Paramètres entraînables:      11,177,538
+Ratio entraînable:                100.0%
+Nombre de couches:                    50
+
+----------------------------------------------------------------------------------------------------
+#     Nom                                      Type                 Détails                       Params
+----------------------------------------------------------------------------------------------------
+1     conv1                                    Conv2d               3→64, k=(7, 7), s=(2, 2)       9,408
+2     bn1                                      BatchNorm2d          features=64                      128
+3     relu                                     ReLU                 activation                         0
+4     layer1.0.conv1                           Conv2d               64→64, k=(3, 3), s=(1, 1)     36,864
+5     layer1.0.bn1                             BatchNorm2d          features=64                      128
+6     layer1.0.relu                            ReLU                 activation                         0
+7     layer1.0.conv2                           Conv2d               64→64, k=(3, 3), s=(1, 1)     36,864
+8     layer1.0.bn2                             BatchNorm2d          features=64                      128
+9     layer1.1.conv1                           Conv2d               64→64, k=(3, 3), s=(1, 1)     36,864
+10    layer1.1.bn1                             BatchNorm2d          features=64                      128
+11    layer1.1.relu                            ReLU                 activation                         0
+12    layer1.1.conv2                           Conv2d               64→64, k=(3, 3), s=(1, 1)     36,864
+13    layer1.1.bn2                             BatchNorm2d          features=64                      128
+14    layer2.0.conv1                           Conv2d               64→128, k=(3, 3), s=(2, 2)     73,728
+15    layer2.0.bn1                             BatchNorm2d          features=128                     256
+16    layer2.0.relu                            ReLU                 activation                         0
+17    layer2.0.conv2                           Conv2d               128→128, k=(3, 3), s=(1, 1)    147,456
+18    layer2.0.bn2                             BatchNorm2d          features=128                     256
+19    layer2.0.downsample.0                    Conv2d               64→128, k=(1, 1), s=(2, 2)      8,192
+20    layer2.0.downsample.1                    BatchNorm2d          features=128                     256
+21    layer2.1.conv1                           Conv2d               128→128, k=(3, 3), s=(1, 1)    147,456
+22    layer2.1.bn1                             BatchNorm2d          features=128                     256
+23    layer2.1.relu                            ReLU                 activation                         0
+24    layer2.1.conv2                           Conv2d               128→128, k=(3, 3), s=(1, 1)    147,456
+25    layer2.1.bn2                             BatchNorm2d          features=128                     256
+26    layer3.0.conv1                           Conv2d               128→256, k=(3, 3), s=(2, 2)    294,912
+27    layer3.0.bn1                             BatchNorm2d          features=256                     512
+28    layer3.0.relu                            ReLU                 activation                         0
+29    layer3.0.conv2                           Conv2d               256→256, k=(3, 3), s=(1, 1)    589,824
+30    layer3.0.bn2                             BatchNorm2d          features=256                     512
+31    layer3.0.downsample.0                    Conv2d               128→256, k=(1, 1), s=(2, 2)     32,768
+32    layer3.0.downsample.1                    BatchNorm2d          features=256                     512
+33    layer3.1.conv1                           Conv2d               256→256, k=(3, 3), s=(1, 1)    589,824
+34    layer3.1.bn1                             BatchNorm2d          features=256                     512
+35    layer3.1.relu                            ReLU                 activation                         0
+36    layer3.1.conv2                           Conv2d               256→256, k=(3, 3), s=(1, 1)    589,824
+37    layer3.1.bn2                             BatchNorm2d          features=256                     512
+38    layer4.0.conv1                           Conv2d               256→512, k=(3, 3), s=(2, 2)  1,179,648
+39    layer4.0.bn1                             BatchNorm2d          features=512                   1,024
+40    layer4.0.relu                            ReLU                 activation                         0
+41    layer4.0.conv2                           Conv2d               512→512, k=(3, 3), s=(1, 1)  2,359,296
+42    layer4.0.bn2                             BatchNorm2d          features=512                   1,024
+43    layer4.0.downsample.0                    Conv2d               256→512, k=(1, 1), s=(2, 2)    131,072
+44    layer4.0.downsample.1                    BatchNorm2d          features=512                   1,024
+45    layer4.1.conv1                           Conv2d               512→512, k=(3, 3), s=(1, 1)  2,359,296
+46    layer4.1.bn1                             BatchNorm2d          features=512                   1,024
+47    layer4.1.relu                            ReLU                 activation                         0
+48    layer4.1.conv2                           Conv2d               512→512, k=(3, 3), s=(1, 1)  2,359,296
+49    layer4.1.bn2                             BatchNorm2d          features=512                   1,024
+50    fc                                       Linear               512→2                          1,026
+----------------------------------------------------------------------------------------------------

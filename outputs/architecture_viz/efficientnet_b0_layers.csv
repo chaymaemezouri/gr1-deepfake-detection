@@ -1,0 +1,132 @@
+Layer,Name,Type,Details,Parameters,Trainable,Output Shape
+1,conv_stem,Conv2d,"3→32, k=(3, 3), s=(2, 2)",864,Yes,C=32
+2,bn1.act,SiLU,activation,0,No,
+3,blocks.0.0.conv_dw,Conv2d,"32→32, k=(3, 3), s=(1, 1)",288,Yes,C=32
+4,blocks.0.0.bn1.act,SiLU,activation,0,No,
+5,blocks.0.0.se.conv_reduce,Conv2d,"32→8, k=(1, 1), s=(1, 1)",264,Yes,C=8
+6,blocks.0.0.se.act1,SiLU,activation,0,No,
+7,blocks.0.0.se.conv_expand,Conv2d,"8→32, k=(1, 1), s=(1, 1)",288,Yes,C=32
+8,blocks.0.0.conv_pw,Conv2d,"32→16, k=(1, 1), s=(1, 1)",512,Yes,C=16
+9,blocks.1.0.conv_pw,Conv2d,"16→96, k=(1, 1), s=(1, 1)",1536,Yes,C=96
+10,blocks.1.0.bn1.act,SiLU,activation,0,No,
+11,blocks.1.0.conv_dw,Conv2d,"96→96, k=(3, 3), s=(2, 2)",864,Yes,C=96
+12,blocks.1.0.bn2.act,SiLU,activation,0,No,
+13,blocks.1.0.se.conv_reduce,Conv2d,"96→4, k=(1, 1), s=(1, 1)",388,Yes,C=4
+14,blocks.1.0.se.act1,SiLU,activation,0,No,
+15,blocks.1.0.se.conv_expand,Conv2d,"4→96, k=(1, 1), s=(1, 1)",480,Yes,C=96
+16,blocks.1.0.conv_pwl,Conv2d,"96→24, k=(1, 1), s=(1, 1)",2304,Yes,C=24
+17,blocks.1.1.conv_pw,Conv2d,"24→144, k=(1, 1), s=(1, 1)",3456,Yes,C=144
+18,blocks.1.1.bn1.act,SiLU,activation,0,No,
+19,blocks.1.1.conv_dw,Conv2d,"144→144, k=(3, 3), s=(1, 1)",1296,Yes,C=144
+20,blocks.1.1.bn2.act,SiLU,activation,0,No,
+21,blocks.1.1.se.conv_reduce,Conv2d,"144→6, k=(1, 1), s=(1, 1)",870,Yes,C=6
+22,blocks.1.1.se.act1,SiLU,activation,0,No,
+23,blocks.1.1.se.conv_expand,Conv2d,"6→144, k=(1, 1), s=(1, 1)",1008,Yes,C=144
+24,blocks.1.1.conv_pwl,Conv2d,"144→24, k=(1, 1), s=(1, 1)",3456,Yes,C=24
+25,blocks.2.0.conv_pw,Conv2d,"24→144, k=(1, 1), s=(1, 1)",3456,Yes,C=144
+26,blocks.2.0.bn1.act,SiLU,activation,0,No,
+27,blocks.2.0.conv_dw,Conv2d,"144→144, k=(5, 5), s=(2, 2)",3600,Yes,C=144
+28,blocks.2.0.bn2.act,SiLU,activation,0,No,
+29,blocks.2.0.se.conv_reduce,Conv2d,"144→6, k=(1, 1), s=(1, 1)",870,Yes,C=6
+30,blocks.2.0.se.act1,SiLU,activation,0,No,
+31,blocks.2.0.se.conv_expand,Conv2d,"6→144, k=(1, 1), s=(1, 1)",1008,Yes,C=144
+32,blocks.2.0.conv_pwl,Conv2d,"144→40, k=(1, 1), s=(1, 1)",5760,Yes,C=40
+33,blocks.2.1.conv_pw,Conv2d,"40→240, k=(1, 1), s=(1, 1)",9600,Yes,C=240
+34,blocks.2.1.bn1.act,SiLU,activation,0,No,
+35,blocks.2.1.conv_dw,Conv2d,"240→240, k=(5, 5), s=(1, 1)",6000,Yes,C=240
+36,blocks.2.1.bn2.act,SiLU,activation,0,No,
+37,blocks.2.1.se.conv_reduce,Conv2d,"240→10, k=(1, 1), s=(1, 1)",2410,Yes,C=10
+38,blocks.2.1.se.act1,SiLU,activation,0,No,
+39,blocks.2.1.se.conv_expand,Conv2d,"10→240, k=(1, 1), s=(1, 1)",2640,Yes,C=240
+40,blocks.2.1.conv_pwl,Conv2d,"240→40, k=(1, 1), s=(1, 1)",9600,Yes,C=40
+41,blocks.3.0.conv_pw,Conv2d,"40→240, k=(1, 1), s=(1, 1)",9600,Yes,C=240
+42,blocks.3.0.bn1.act,SiLU,activation,0,No,
+43,blocks.3.0.conv_dw,Conv2d,"240→240, k=(3, 3), s=(2, 2)",2160,Yes,C=240
+44,blocks.3.0.bn2.act,SiLU,activation,0,No,
+45,blocks.3.0.se.conv_reduce,Conv2d,"240→10, k=(1, 1), s=(1, 1)",2410,Yes,C=10
+46,blocks.3.0.se.act1,SiLU,activation,0,No,
+47,blocks.3.0.se.conv_expand,Conv2d,"10→240, k=(1, 1), s=(1, 1)",2640,Yes,C=240
+48,blocks.3.0.conv_pwl,Conv2d,"240→80, k=(1, 1), s=(1, 1)",19200,Yes,C=80
+49,blocks.3.1.conv_pw,Conv2d,"80→480, k=(1, 1), s=(1, 1)",38400,Yes,C=480
+50,blocks.3.1.bn1.act,SiLU,activation,0,No,
+51,blocks.3.1.conv_dw,Conv2d,"480→480, k=(3, 3), s=(1, 1)",4320,Yes,C=480
+52,blocks.3.1.bn2.act,SiLU,activation,0,No,
+53,blocks.3.1.se.conv_reduce,Conv2d,"480→20, k=(1, 1), s=(1, 1)",9620,Yes,C=20
+54,blocks.3.1.se.act1,SiLU,activation,0,No,
+55,blocks.3.1.se.conv_expand,Conv2d,"20→480, k=(1, 1), s=(1, 1)",10080,Yes,C=480
+56,blocks.3.1.conv_pwl,Conv2d,"480→80, k=(1, 1), s=(1, 1)",38400,Yes,C=80
+57,blocks.3.2.conv_pw,Conv2d,"80→480, k=(1, 1), s=(1, 1)",38400,Yes,C=480
+58,blocks.3.2.bn1.act,SiLU,activation,0,No,
+59,blocks.3.2.conv_dw,Conv2d,"480→480, k=(3, 3), s=(1, 1)",4320,Yes,C=480
+60,blocks.3.2.bn2.act,SiLU,activation,0,No,
+61,blocks.3.2.se.conv_reduce,Conv2d,"480→20, k=(1, 1), s=(1, 1)",9620,Yes,C=20
+62,blocks.3.2.se.act1,SiLU,activation,0,No,
+63,blocks.3.2.se.conv_expand,Conv2d,"20→480, k=(1, 1), s=(1, 1)",10080,Yes,C=480
+64,blocks.3.2.conv_pwl,Conv2d,"480→80, k=(1, 1), s=(1, 1)",38400,Yes,C=80
+65,blocks.4.0.conv_pw,Conv2d,"80→480, k=(1, 1), s=(1, 1)",38400,Yes,C=480
+66,blocks.4.0.bn1.act,SiLU,activation,0,No,
+67,blocks.4.0.conv_dw,Conv2d,"480→480, k=(5, 5), s=(1, 1)",12000,Yes,C=480
+68,blocks.4.0.bn2.act,SiLU,activation,0,No,
+69,blocks.4.0.se.conv_reduce,Conv2d,"480→20, k=(1, 1), s=(1, 1)",9620,Yes,C=20
+70,blocks.4.0.se.act1,SiLU,activation,0,No,
+71,blocks.4.0.se.conv_expand,Conv2d,"20→480, k=(1, 1), s=(1, 1)",10080,Yes,C=480
+72,blocks.4.0.conv_pwl,Conv2d,"480→112, k=(1, 1), s=(1, 1)",53760,Yes,C=112
+73,blocks.4.1.conv_pw,Conv2d,"112→672, k=(1, 1), s=(1, 1)",75264,Yes,C=672
+74,blocks.4.1.bn1.act,SiLU,activation,0,No,
+75,blocks.4.1.conv_dw,Conv2d,"672→672, k=(5, 5), s=(1, 1)",16800,Yes,C=672
+76,blocks.4.1.bn2.act,SiLU,activation,0,No,
+77,blocks.4.1.se.conv_reduce,Conv2d,"672→28, k=(1, 1), s=(1, 1)",18844,Yes,C=28
+78,blocks.4.1.se.act1,SiLU,activation,0,No,
+79,blocks.4.1.se.conv_expand,Conv2d,"28→672, k=(1, 1), s=(1, 1)",19488,Yes,C=672
+80,blocks.4.1.conv_pwl,Conv2d,"672→112, k=(1, 1), s=(1, 1)",75264,Yes,C=112
+81,blocks.4.2.conv_pw,Conv2d,"112→672, k=(1, 1), s=(1, 1)",75264,Yes,C=672
+82,blocks.4.2.bn1.act,SiLU,activation,0,No,
+83,blocks.4.2.conv_dw,Conv2d,"672→672, k=(5, 5), s=(1, 1)",16800,Yes,C=672
+84,blocks.4.2.bn2.act,SiLU,activation,0,No,
+85,blocks.4.2.se.conv_reduce,Conv2d,"672→28, k=(1, 1), s=(1, 1)",18844,Yes,C=28
+86,blocks.4.2.se.act1,SiLU,activation,0,No,
+87,blocks.4.2.se.conv_expand,Conv2d,"28→672, k=(1, 1), s=(1, 1)",19488,Yes,C=672
+88,blocks.4.2.conv_pwl,Conv2d,"672→112, k=(1, 1), s=(1, 1)",75264,Yes,C=112
+89,blocks.5.0.conv_pw,Conv2d,"112→672, k=(1, 1), s=(1, 1)",75264,Yes,C=672
+90,blocks.5.0.bn1.act,SiLU,activation,0,No,
+91,blocks.5.0.conv_dw,Conv2d,"672→672, k=(5, 5), s=(2, 2)",16800,Yes,C=672
+92,blocks.5.0.bn2.act,SiLU,activation,0,No,
+93,blocks.5.0.se.conv_reduce,Conv2d,"672→28, k=(1, 1), s=(1, 1)",18844,Yes,C=28
+94,blocks.5.0.se.act1,SiLU,activation,0,No,
+95,blocks.5.0.se.conv_expand,Conv2d,"28→672, k=(1, 1), s=(1, 1)",19488,Yes,C=672
+96,blocks.5.0.conv_pwl,Conv2d,"672→192, k=(1, 1), s=(1, 1)",129024,Yes,C=192
+97,blocks.5.1.conv_pw,Conv2d,"192→1152, k=(1, 1), s=(1, 1)",221184,Yes,C=1152
+98,blocks.5.1.bn1.act,SiLU,activation,0,No,
+99,blocks.5.1.conv_dw,Conv2d,"1152→1152, k=(5, 5), s=(1, 1)",28800,Yes,C=1152
+100,blocks.5.1.bn2.act,SiLU,activation,0,No,
+101,blocks.5.1.se.conv_reduce,Conv2d,"1152→48, k=(1, 1), s=(1, 1)",55344,Yes,C=48
+102,blocks.5.1.se.act1,SiLU,activation,0,No,
+103,blocks.5.1.se.conv_expand,Conv2d,"48→1152, k=(1, 1), s=(1, 1)",56448,Yes,C=1152
+104,blocks.5.1.conv_pwl,Conv2d,"1152→192, k=(1, 1), s=(1, 1)",221184,Yes,C=192
+105,blocks.5.2.conv_pw,Conv2d,"192→1152, k=(1, 1), s=(1, 1)",221184,Yes,C=1152
+106,blocks.5.2.bn1.act,SiLU,activation,0,No,
+107,blocks.5.2.conv_dw,Conv2d,"1152→1152, k=(5, 5), s=(1, 1)",28800,Yes,C=1152
+108,blocks.5.2.bn2.act,SiLU,activation,0,No,
+109,blocks.5.2.se.conv_reduce,Conv2d,"1152→48, k=(1, 1), s=(1, 1)",55344,Yes,C=48
+110,blocks.5.2.se.act1,SiLU,activation,0,No,
+111,blocks.5.2.se.conv_expand,Conv2d,"48→1152, k=(1, 1), s=(1, 1)",56448,Yes,C=1152
+112,blocks.5.2.conv_pwl,Conv2d,"1152→192, k=(1, 1), s=(1, 1)",221184,Yes,C=192
+113,blocks.5.3.conv_pw,Conv2d,"192→1152, k=(1, 1), s=(1, 1)",221184,Yes,C=1152
+114,blocks.5.3.bn1.act,SiLU,activation,0,No,
+115,blocks.5.3.conv_dw,Conv2d,"1152→1152, k=(5, 5), s=(1, 1)",28800,Yes,C=1152
+116,blocks.5.3.bn2.act,SiLU,activation,0,No,
+117,blocks.5.3.se.conv_reduce,Conv2d,"1152→48, k=(1, 1), s=(1, 1)",55344,Yes,C=48
+118,blocks.5.3.se.act1,SiLU,activation,0,No,
+119,blocks.5.3.se.conv_expand,Conv2d,"48→1152, k=(1, 1), s=(1, 1)",56448,Yes,C=1152
+120,blocks.5.3.conv_pwl,Conv2d,"1152→192, k=(1, 1), s=(1, 1)",221184,Yes,C=192
+121,blocks.6.0.conv_pw,Conv2d,"192→1152, k=(1, 1), s=(1, 1)",221184,Yes,C=1152
+122,blocks.6.0.bn1.act,SiLU,activation,0,No,
+123,blocks.6.0.conv_dw,Conv2d,"1152→1152, k=(3, 3), s=(1, 1)",10368,Yes,C=1152
+124,blocks.6.0.bn2.act,SiLU,activation,0,No,
+125,blocks.6.0.se.conv_reduce,Conv2d,"1152→48, k=(1, 1), s=(1, 1)",55344,Yes,C=48
+126,blocks.6.0.se.act1,SiLU,activation,0,No,
+127,blocks.6.0.se.conv_expand,Conv2d,"48→1152, k=(1, 1), s=(1, 1)",56448,Yes,C=1152
+128,blocks.6.0.conv_pwl,Conv2d,"1152→320, k=(1, 1), s=(1, 1)",368640,Yes,C=320
+129,conv_head,Conv2d,"320→1280, k=(1, 1), s=(1, 1)",409600,Yes,C=1280
+130,bn2.act,SiLU,activation,0,No,
+131,classifier,Linear,1280→2,2562,Yes,"(2,)"

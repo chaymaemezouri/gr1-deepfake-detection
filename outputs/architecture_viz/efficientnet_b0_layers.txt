@@ -1,0 +1,144 @@
+====================================================================================================
+ARCHITECTURE: EfficientNet-B0
+====================================================================================================
+
+Paramètres totaux:             4,010,110
+Paramètres entraînables:       4,010,110
+Ratio entraînable:                100.0%
+Nombre de couches:                   131
+
+----------------------------------------------------------------------------------------------------
+#     Nom                                      Type                 Détails                       Params
+----------------------------------------------------------------------------------------------------
+1     conv_stem                                Conv2d               3→32, k=(3, 3), s=(2, 2)         864
+2     bn1.act                                  SiLU                 activation                         0
+3     blocks.0.0.conv_dw                       Conv2d               32→32, k=(3, 3), s=(1, 1)        288
+4     blocks.0.0.bn1.act                       SiLU                 activation                         0
+5     blocks.0.0.se.conv_reduce                Conv2d               32→8, k=(1, 1), s=(1, 1)         264
+6     blocks.0.0.se.act1                       SiLU                 activation                         0
+7     blocks.0.0.se.conv_expand                Conv2d               8→32, k=(1, 1), s=(1, 1)         288
+8     blocks.0.0.conv_pw                       Conv2d               32→16, k=(1, 1), s=(1, 1)        512
+9     blocks.1.0.conv_pw                       Conv2d               16→96, k=(1, 1), s=(1, 1)      1,536
+10    blocks.1.0.bn1.act                       SiLU                 activation                         0
+11    blocks.1.0.conv_dw                       Conv2d               96→96, k=(3, 3), s=(2, 2)        864
+12    blocks.1.0.bn2.act                       SiLU                 activation                         0
+13    blocks.1.0.se.conv_reduce                Conv2d               96→4, k=(1, 1), s=(1, 1)         388
+14    blocks.1.0.se.act1                       SiLU                 activation                         0
+15    blocks.1.0.se.conv_expand                Conv2d               4→96, k=(1, 1), s=(1, 1)         480
+16    blocks.1.0.conv_pwl                      Conv2d               96→24, k=(1, 1), s=(1, 1)      2,304
+17    blocks.1.1.conv_pw                       Conv2d               24→144, k=(1, 1), s=(1, 1)      3,456
+18    blocks.1.1.bn1.act                       SiLU                 activation                         0
+19    blocks.1.1.conv_dw                       Conv2d               144→144, k=(3, 3), s=(1, 1)      1,296
+20    blocks.1.1.bn2.act                       SiLU                 activation                         0
+21    blocks.1.1.se.conv_reduce                Conv2d               144→6, k=(1, 1), s=(1, 1)        870
+22    blocks.1.1.se.act1                       SiLU                 activation                         0
+23    blocks.1.1.se.conv_expand                Conv2d               6→144, k=(1, 1), s=(1, 1)      1,008
+24    blocks.1.1.conv_pwl                      Conv2d               144→24, k=(1, 1), s=(1, 1)      3,456
+25    blocks.2.0.conv_pw                       Conv2d               24→144, k=(1, 1), s=(1, 1)      3,456
+26    blocks.2.0.bn1.act                       SiLU                 activation                         0
+27    blocks.2.0.conv_dw                       Conv2d               144→144, k=(5, 5), s=(2, 2)      3,600
+28    blocks.2.0.bn2.act                       SiLU                 activation                         0
+29    blocks.2.0.se.conv_reduce                Conv2d               144→6, k=(1, 1), s=(1, 1)        870
+30    blocks.2.0.se.act1                       SiLU                 activation                         0
+31    blocks.2.0.se.conv_expand                Conv2d               6→144, k=(1, 1), s=(1, 1)      1,008
+32    blocks.2.0.conv_pwl                      Conv2d               144→40, k=(1, 1), s=(1, 1)      5,760
+33    blocks.2.1.conv_pw                       Conv2d               40→240, k=(1, 1), s=(1, 1)      9,600
+34    blocks.2.1.bn1.act                       SiLU                 activation                         0
+35    blocks.2.1.conv_dw                       Conv2d               240→240, k=(5, 5), s=(1, 1)      6,000
+36    blocks.2.1.bn2.act                       SiLU                 activation                         0
+37    blocks.2.1.se.conv_reduce                Conv2d               240→10, k=(1, 1), s=(1, 1)      2,410
+38    blocks.2.1.se.act1                       SiLU                 activation                         0
+39    blocks.2.1.se.conv_expand                Conv2d               10→240, k=(1, 1), s=(1, 1)      2,640
+40    blocks.2.1.conv_pwl                      Conv2d               240→40, k=(1, 1), s=(1, 1)      9,600
+41    blocks.3.0.conv_pw                       Conv2d               40→240, k=(1, 1), s=(1, 1)      9,600
+42    blocks.3.0.bn1.act                       SiLU                 activation                         0
+43    blocks.3.0.conv_dw                       Conv2d               240→240, k=(3, 3), s=(2, 2)      2,160
+44    blocks.3.0.bn2.act                       SiLU                 activation                         0
+45    blocks.3.0.se.conv_reduce                Conv2d               240→10, k=(1, 1), s=(1, 1)      2,410
+46    blocks.3.0.se.act1                       SiLU                 activation                         0
+47    blocks.3.0.se.conv_expand                Conv2d               10→240, k=(1, 1), s=(1, 1)      2,640
+48    blocks.3.0.conv_pwl                      Conv2d               240→80, k=(1, 1), s=(1, 1)     19,200
+49    blocks.3.1.conv_pw                       Conv2d               80→480, k=(1, 1), s=(1, 1)     38,400
+50    blocks.3.1.bn1.act                       SiLU                 activation                         0
+51    blocks.3.1.conv_dw                       Conv2d               480→480, k=(3, 3), s=(1, 1)      4,320
+52    blocks.3.1.bn2.act                       SiLU                 activation                         0
+53    blocks.3.1.se.conv_reduce                Conv2d               480→20, k=(1, 1), s=(1, 1)      9,620
+54    blocks.3.1.se.act1                       SiLU                 activation                         0
+55    blocks.3.1.se.conv_expand                Conv2d               20→480, k=(1, 1), s=(1, 1)     10,080
+56    blocks.3.1.conv_pwl                      Conv2d               480→80, k=(1, 1), s=(1, 1)     38,400
+57    blocks.3.2.conv_pw                       Conv2d               80→480, k=(1, 1), s=(1, 1)     38,400
+58    blocks.3.2.bn1.act                       SiLU                 activation                         0
+59    blocks.3.2.conv_dw                       Conv2d               480→480, k=(3, 3), s=(1, 1)      4,320
+60    blocks.3.2.bn2.act                       SiLU                 activation                         0
+61    blocks.3.2.se.conv_reduce                Conv2d               480→20, k=(1, 1), s=(1, 1)      9,620
+62    blocks.3.2.se.act1                       SiLU                 activation                         0
+63    blocks.3.2.se.conv_expand                Conv2d               20→480, k=(1, 1), s=(1, 1)     10,080
+64    blocks.3.2.conv_pwl                      Conv2d               480→80, k=(1, 1), s=(1, 1)     38,400
+65    blocks.4.0.conv_pw                       Conv2d               80→480, k=(1, 1), s=(1, 1)     38,400
+66    blocks.4.0.bn1.act                       SiLU                 activation                         0
+67    blocks.4.0.conv_dw                       Conv2d               480→480, k=(5, 5), s=(1, 1)     12,000
+68    blocks.4.0.bn2.act                       SiLU                 activation                         0
+69    blocks.4.0.se.conv_reduce                Conv2d               480→20, k=(1, 1), s=(1, 1)      9,620
+70    blocks.4.0.se.act1                       SiLU                 activation                         0
+71    blocks.4.0.se.conv_expand                Conv2d               20→480, k=(1, 1), s=(1, 1)     10,080
+72    blocks.4.0.conv_pwl                      Conv2d               480→112, k=(1, 1), s=(1, 1)     53,760
+73    blocks.4.1.conv_pw                       Conv2d               112→672, k=(1, 1), s=(1, 1)     75,264
+74    blocks.4.1.bn1.act                       SiLU                 activation                         0
+75    blocks.4.1.conv_dw                       Conv2d               672→672, k=(5, 5), s=(1, 1)     16,800
+76    blocks.4.1.bn2.act                       SiLU                 activation                         0
+77    blocks.4.1.se.conv_reduce                Conv2d               672→28, k=(1, 1), s=(1, 1)     18,844
+78    blocks.4.1.se.act1                       SiLU                 activation                         0
+79    blocks.4.1.se.conv_expand                Conv2d               28→672, k=(1, 1), s=(1, 1)     19,488
+80    blocks.4.1.conv_pwl                      Conv2d               672→112, k=(1, 1), s=(1, 1)     75,264
+81    blocks.4.2.conv_pw                       Conv2d               112→672, k=(1, 1), s=(1, 1)     75,264
+82    blocks.4.2.bn1.act                       SiLU                 activation                         0
+83    blocks.4.2.conv_dw                       Conv2d               672→672, k=(5, 5), s=(1, 1)     16,800
+84    blocks.4.2.bn2.act                       SiLU                 activation                         0
+85    blocks.4.2.se.conv_reduce                Conv2d               672→28, k=(1, 1), s=(1, 1)     18,844
+86    blocks.4.2.se.act1                       SiLU                 activation                         0
+87    blocks.4.2.se.conv_expand                Conv2d               28→672, k=(1, 1), s=(1, 1)     19,488
+88    blocks.4.2.conv_pwl                      Conv2d               672→112, k=(1, 1), s=(1, 1)     75,264
+89    blocks.5.0.conv_pw                       Conv2d               112→672, k=(1, 1), s=(1, 1)     75,264
+90    blocks.5.0.bn1.act                       SiLU                 activation                         0
+91    blocks.5.0.conv_dw                       Conv2d               672→672, k=(5, 5), s=(2, 2)     16,800
+92    blocks.5.0.bn2.act                       SiLU                 activation                         0
+93    blocks.5.0.se.conv_reduce                Conv2d               672→28, k=(1, 1), s=(1, 1)     18,844
+94    blocks.5.0.se.act1                       SiLU                 activation                         0
+95    blocks.5.0.se.conv_expand                Conv2d               28→672, k=(1, 1), s=(1, 1)     19,488
+96    blocks.5.0.conv_pwl                      Conv2d               672→192, k=(1, 1), s=(1, 1)    129,024
+97    blocks.5.1.conv_pw                       Conv2d               192→1152, k=(1, 1), s=(1, 1)    221,184
+98    blocks.5.1.bn1.act                       SiLU                 activation                         0
+99    blocks.5.1.conv_dw                       Conv2d               1152→1152, k=(5, 5), s=(1, 1)     28,800
+100   blocks.5.1.bn2.act                       SiLU                 activation                         0
+101   blocks.5.1.se.conv_reduce                Conv2d               1152→48, k=(1, 1), s=(1, 1)     55,344
+102   blocks.5.1.se.act1                       SiLU                 activation                         0
+103   blocks.5.1.se.conv_expand                Conv2d               48→1152, k=(1, 1), s=(1, 1)     56,448
+104   blocks.5.1.conv_pwl                      Conv2d               1152→192, k=(1, 1), s=(1, 1)    221,184
+105   blocks.5.2.conv_pw                       Conv2d               192→1152, k=(1, 1), s=(1, 1)    221,184
+106   blocks.5.2.bn1.act                       SiLU                 activation                         0
+107   blocks.5.2.conv_dw                       Conv2d               1152→1152, k=(5, 5), s=(1, 1)     28,800
+108   blocks.5.2.bn2.act                       SiLU                 activation                         0
+109   blocks.5.2.se.conv_reduce                Conv2d               1152→48, k=(1, 1), s=(1, 1)     55,344
+110   blocks.5.2.se.act1                       SiLU                 activation                         0
+111   blocks.5.2.se.conv_expand                Conv2d               48→1152, k=(1, 1), s=(1, 1)     56,448
+112   blocks.5.2.conv_pwl                      Conv2d               1152→192, k=(1, 1), s=(1, 1)    221,184
+113   blocks.5.3.conv_pw                       Conv2d               192→1152, k=(1, 1), s=(1, 1)    221,184
+114   blocks.5.3.bn1.act                       SiLU                 activation                         0
+115   blocks.5.3.conv_dw                       Conv2d               1152→1152, k=(5, 5), s=(1, 1)     28,800
+116   blocks.5.3.bn2.act                       SiLU                 activation                         0
+117   blocks.5.3.se.conv_reduce                Conv2d               1152→48, k=(1, 1), s=(1, 1)     55,344
+118   blocks.5.3.se.act1                       SiLU                 activation                         0
+119   blocks.5.3.se.conv_expand                Conv2d               48→1152, k=(1, 1), s=(1, 1)     56,448
+120   blocks.5.3.conv_pwl                      Conv2d               1152→192, k=(1, 1), s=(1, 1)    221,184
+121   blocks.6.0.conv_pw                       Conv2d               192→1152, k=(1, 1), s=(1, 1)    221,184
+122   blocks.6.0.bn1.act                       SiLU                 activation                         0
+123   blocks.6.0.conv_dw                       Conv2d               1152→1152, k=(3, 3), s=(1, 1)     10,368
+124   blocks.6.0.bn2.act                       SiLU                 activation                         0
+125   blocks.6.0.se.conv_reduce                Conv2d               1152→48, k=(1, 1), s=(1, 1)     55,344
+126   blocks.6.0.se.act1                       SiLU                 activation                         0
+127   blocks.6.0.se.conv_expand                Conv2d               48→1152, k=(1, 1), s=(1, 1)     56,448
+128   blocks.6.0.conv_pwl                      Conv2d               1152→320, k=(1, 1), s=(1, 1)    368,640
+129   conv_head                                Conv2d               320→1280, k=(1, 1), s=(1, 1)    409,600
+130   bn2.act                                  SiLU                 activation                         0
+131   classifier                               Linear               1280→2                         2,562
+----------------------------------------------------------------------------------------------------

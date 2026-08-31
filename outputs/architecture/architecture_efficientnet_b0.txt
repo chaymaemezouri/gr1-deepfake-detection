@@ -1,0 +1,242 @@
+====================================================================================================
+ARCHITECTURE: EfficientNet-B0
+====================================================================================================
+
+Paramètres totaux:      4,010,110
+Paramètres entraînables: 4,010,110
+Paramètres gelés:       0
+Nombre de couches:      230
+
+Types de couches:
+----------------------------------------------------------------------------------------------------
+  Conv2d                                   :   81
+  Identity                                 :   81
+  SiLU                                     :   49
+  Sigmoid                                  :   16
+  AdaptiveAvgPool2d                        :    1
+  Flatten                                  :    1
+  Linear                                   :    1
+
+====================================================================================================
+DÉTAIL DES COUCHES
+====================================================================================================
+
+[1] conv_stem
+    Type: Conv2d
+    Params: 864
+    Channels: 3 → 32 | Kernel: (3, 3)
+
+[2] bn1.drop
+    Type: Identity
+    Params: 0
+
+[3] bn1.act
+    Type: SiLU
+    Params: 0
+
+[4] blocks.0.0.conv_dw
+    Type: Conv2d
+    Params: 288
+    Channels: 32 → 32 | Kernel: (3, 3)
+
+[5] blocks.0.0.bn1.drop
+    Type: Identity
+    Params: 0
+
+[6] blocks.0.0.bn1.act
+    Type: SiLU
+    Params: 0
+
+[7] blocks.0.0.se.conv_reduce
+    Type: Conv2d
+    Params: 264
+    Channels: 32 → 8 | Kernel: (1, 1)
+
+[8] blocks.0.0.se.act1
+    Type: SiLU
+    Params: 0
+
+[9] blocks.0.0.se.conv_expand
+    Type: Conv2d
+    Params: 288
+    Channels: 8 → 32 | Kernel: (1, 1)
+
+[10] blocks.0.0.se.gate
+    Type: Sigmoid
+    Params: 0
+
+[11] blocks.0.0.conv_pw
+    Type: Conv2d
+    Params: 512
+    Channels: 32 → 16 | Kernel: (1, 1)
+
+[12] blocks.0.0.bn2.drop
+    Type: Identity
+    Params: 0
+
+[13] blocks.0.0.bn2.act
+    Type: Identity
+    Params: 0
+
+[14] blocks.0.0.drop_path
+    Type: Identity
+    Params: 0
+
+[15] blocks.1.0.conv_pw
+    Type: Conv2d
+    Params: 1,536
+    Channels: 16 → 96 | Kernel: (1, 1)
+
+[16] blocks.1.0.bn1.drop
+    Type: Identity
+    Params: 0
+
+[17] blocks.1.0.bn1.act
+    Type: SiLU
+    Params: 0
+
+[18] blocks.1.0.conv_dw
+    Type: Conv2d
+    Params: 864
+    Channels: 96 → 96 | Kernel: (3, 3)
+
+[19] blocks.1.0.bn2.drop
+    Type: Identity
+    Params: 0
+
+[20] blocks.1.0.bn2.act
+    Type: SiLU
+    Params: 0
+
+[21] blocks.1.0.se.conv_reduce
+    Type: Conv2d
+    Params: 388
+    Channels: 96 → 4 | Kernel: (1, 1)
+
+[22] blocks.1.0.se.act1
+    Type: SiLU
+    Params: 0
+
+[23] blocks.1.0.se.conv_expand
+    Type: Conv2d
+    Params: 480
+    Channels: 4 → 96 | Kernel: (1, 1)
+
+[24] blocks.1.0.se.gate
+    Type: Sigmoid
+    Params: 0
+
+[25] blocks.1.0.conv_pwl
+    Type: Conv2d
+    Params: 2,304
+    Channels: 96 → 24 | Kernel: (1, 1)
+
+[26] blocks.1.0.bn3.drop
+    Type: Identity
+    Params: 0
+
+[27] blocks.1.0.bn3.act
+    Type: Identity
+    Params: 0
+
+[28] blocks.1.0.drop_path
+    Type: Identity
+    Params: 0
+
+[29] blocks.1.1.conv_pw
+    Type: Conv2d
+    Params: 3,456
+    Channels: 24 → 144 | Kernel: (1, 1)
+
+[30] blocks.1.1.bn1.drop
+    Type: Identity
+    Params: 0
+
+[31] blocks.1.1.bn1.act
+    Type: SiLU
+    Params: 0
+
+[32] blocks.1.1.conv_dw
+    Type: Conv2d
+    Params: 1,296
+    Channels: 144 → 144 | Kernel: (3, 3)
+
+[33] blocks.1.1.bn2.drop
+    Type: Identity
+    Params: 0
+
+[34] blocks.1.1.bn2.act
+    Type: SiLU
+    Params: 0
+
+[35] blocks.1.1.se.conv_reduce
+    Type: Conv2d
+    Params: 870
+    Channels: 144 → 6 | Kernel: (1, 1)
+
+[36] blocks.1.1.se.act1
+    Type: SiLU
+    Params: 0
+
+[37] blocks.1.1.se.conv_expand
+    Type: Conv2d
+    Params: 1,008
+    Channels: 6 → 144 | Kernel: (1, 1)
+
+[38] blocks.1.1.se.gate
+    Type: Sigmoid
+    Params: 0
+
+[39] blocks.1.1.conv_pwl
+    Type: Conv2d
+    Params: 3,456
+    Channels: 144 → 24 | Kernel: (1, 1)
+
+[40] blocks.1.1.bn3.drop
+    Type: Identity
+    Params: 0
+
+[41] blocks.1.1.bn3.act
+    Type: Identity
+    Params: 0
+
+[42] blocks.1.1.drop_path
+    Type: Identity
+    Params: 0
+
+[43] blocks.2.0.conv_pw
+    Type: Conv2d
+    Params: 3,456
+    Channels: 24 → 144 | Kernel: (1, 1)
+
+[44] blocks.2.0.bn1.drop
+    Type: Identity
+    Params: 0
+
+[45] blocks.2.0.bn1.act
+    Type: SiLU
+    Params: 0
+
+[46] blocks.2.0.conv_dw
+    Type: Conv2d
+    Params: 3,600
+    Channels: 144 → 144 | Kernel: (5, 5)
+
+[47] blocks.2.0.bn2.drop
+    Type: Identity
+    Params: 0
+
+[48] blocks.2.0.bn2.act
+    Type: SiLU
+    Params: 0
+
+[49] blocks.2.0.se.conv_reduce
+    Type: Conv2d
+    Params: 870
+    Channels: 144 → 6 | Kernel: (1, 1)
+
+[50] blocks.2.0.se.act1
+    Type: SiLU
+    Params: 0
+
+... et 180 autres couches
